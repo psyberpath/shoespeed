@@ -6,9 +6,9 @@ import ModificationForm from "@/components/ModificationForm";
 
 type TabId = "checkin" | "modify";
 
-const TABS: { id: TabId; step: string; label: string }[] = [
-  { id: "checkin", step: "1.", label: "Check In" },
-  { id: "modify", step: "2.", label: "Request Shoe Modification" },
+const TABS: { id: TabId; label: string }[] = [
+  { id: "checkin", label: "Check In" },
+  { id: "modify", label: "Modify a Shoe" },
 ];
 
 export default function HomeTabs() {
@@ -31,8 +31,7 @@ export default function HomeTabs() {
                   : "text-stone-warm hover:bg-canvas active:bg-canvas"
               }`}
             >
-              <span className="font-mono-tab mr-1 text-xs font-medium">{t.step}</span>
-              {t.id === "checkin" ? "Check In" : "Modify a Shoe"}
+              {t.label}
             </button>
           );
         })}

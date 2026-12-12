@@ -63,7 +63,7 @@ export default function ModificationForm() {
         <p className="font-mono-tab text-xs tracking-[0.08em] text-cognac uppercase">
           Request logged
         </p>
-        <h2 className="font-heading mt-2 text-2xl font-bold">Modification request received</h2>
+        <h2 className="font-heading mt-2 text-2xl font-bold">Modification request sent</h2>
         <p className="mt-3 text-sm text-stone-warm">
           The workbench has your shoe and the details. We&apos;ll reach out on WhatsApp when
           it&apos;s ready.
@@ -131,9 +131,9 @@ export default function ModificationForm() {
             onClick={() => fileRef.current?.click()}
             className="flex w-full flex-col items-center gap-1.5 rounded-lg border border-dashed border-edge bg-canvas px-4 py-7 text-center active:bg-surface"
           >
-            <span className="font-heading text-sm font-bold text-ink">Take / attach a photo of the shoe</span>
+            <span className="font-heading text-sm font-bold text-ink">Take or attach a photo of the shoe</span>
             <span className="text-xs text-stone-warm">
-              Opens your camera. Photo is compressed before sending.
+              Camera or gallery both work. The photo is compressed before sending.
             </span>
           </button>
         )}
@@ -142,8 +142,6 @@ export default function ModificationForm() {
           id="shoePhoto"
           type="file"
           accept="image/*"
-          capture="environment"
-          required
           className="hidden"
           onChange={handleFile}
         />

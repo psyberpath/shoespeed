@@ -49,22 +49,9 @@ export default function CheckInForm() {
           {String(confirmation.checkInNumber).padStart(3, "0")}
         </p>
         <p className="mt-5 text-sm text-stone-warm">
-          You&apos;re in. Head to the shelf, or open tab 2 to request a modification.
+          You&apos;re all set. If you also want work done on a shoe, switch to the
+          &ldquo;Modify a Shoe&rdquo; tab.
         </p>
-        <button
-          type="button"
-          onClick={() => {
-            setConfirmation(null);
-            setFullName("");
-            setWhatsappNumber("+234 ");
-            setCallNumber("");
-            setEmail("");
-            setSameAsWhatsApp(false);
-          }}
-          className="font-heading mt-6 w-full rounded-lg border border-edge bg-surface px-4 py-3 text-sm font-bold text-ink active:bg-canvas"
-        >
-          Check in the next guest
-        </button>
       </section>
     );
   }

@@ -134,7 +134,6 @@ export default function OffShelfModal({ onClose }: { onClose: () => void }) {
                 ref={fileRef}
                 type="file"
                 accept="image/*"
-                capture="environment"
                 className="hidden"
                 onChange={handleFile}
               />
